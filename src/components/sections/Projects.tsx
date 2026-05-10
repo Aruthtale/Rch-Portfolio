@@ -34,6 +34,11 @@ function ProjectCard({ project, index }: ProjectCardProps) {
     setIsHovered(false);
   };
 
+  const formatUrl = (url: string) => {
+    if (!url) return "";
+    return url.startsWith("http") ? url : `https://${url}`;
+  };
+
   return (
     <motion.div
       ref={cardRef}
@@ -119,7 +124,7 @@ function ProjectCard({ project, index }: ProjectCardProps) {
           {/* Buttons */}
           <div className="flex items-center gap-3">
             <motion.a
-              href={project.live_url}
+              href={formatUrl(project.live_url)}
               target="_blank"
               rel="noopener noreferrer"
               data-cursor="VIEW"
@@ -139,7 +144,7 @@ function ProjectCard({ project, index }: ProjectCardProps) {
             </motion.a>
 
             <motion.a
-              href={project.source_url}
+              href={formatUrl(project.source_url)}
               target="_blank"
               rel="noopener noreferrer"
               data-cursor="CODE"
