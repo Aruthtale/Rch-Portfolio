@@ -271,7 +271,7 @@ export default function Footer() {
                 <div className="flex items-center gap-2">
                   <div className="w-1.5 h-1.5 rounded-full bg-green-500" />
                   <span className="font-jakarta font-black text-[10px] uppercase tracking-widest text-parchment/60">
-                    Web Engineering 🌐
+                    Fullstack Development 🌐
                   </span>
                 </div>
                 <div className="font-jakarta font-black text-[10px] uppercase tracking-widest text-gold">

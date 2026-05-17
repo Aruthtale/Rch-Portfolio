@@ -16,7 +16,7 @@ const marqueeItems = [
 const infoItems = [
   { label: "Location", value: "Cianjur, Indonesia", icon: "📍", rotate: "-1deg" },
   { label: "School", value: "SMKN 1 Cianjur", icon: "🏫", rotate: "1deg" },
-  { label: "Role", value: "Web Engineer", icon: "💻", rotate: "0.5deg" },
+  { label: "Role", value: "Fullstack", icon: "💻", rotate: "0.5deg" },
   { label: "Status", value: "Available", icon: "🚀", rotate: "-0.5deg" },
 ];
 
@@ -105,7 +105,7 @@ export default function About() {
               animate={{ rotate: 8 }}
             >
               <span className="font-jakarta font-black text-xs uppercase text-ink tracking-wider">
-                Web Engineer 💻
+                Fullstack 💻
               </span>
             </motion.div>
           </motion.div>
@@ -140,7 +140,7 @@ export default function About() {
                   As a dedicated <strong className="font-jakarta font-black not-italic text-ink">Software Engineer</strong>, I focus on building robust applications using modern web technologies — because true developers embrace the power of innovation.
                 </p>
                 <p>
-                  Beyond web engineering, I explore the realms of <span className="bg-[#EF4444]/30 px-1 font-black text-ink font-jakarta shadow-[2px_2px_0px_0px_#121212] rotate-1 inline-block">cloud infrastructure</span> and system security — understanding architecture deeply enough to build it better.
+                  Beyond fullstack development, I explore the realms of <span className="bg-[#EF4444]/30 px-1 font-black text-ink font-jakarta shadow-[2px_2px_0px_0px_#121212] rotate-1 inline-block">cloud infrastructure</span> and system security — understanding architecture deeply enough to build it better.
                 </p>
               </div>
             </div>
