@@ -1,6 +1,5 @@
 import { useRef } from "react";
 import { motion, useInView } from "framer-motion";
-import Marquee from "../Marquee";
 import Doodle from "../Doodle";
 
 const marqueeItems = [
@@ -174,7 +173,7 @@ export default function About() {
             </div>
             
             <div className="space-y-4">
-              {infoItems.map((item, i) => (
+              {infoItems.map((item) => (
                 <motion.div
                   key={item.label}
                   whileHover={{ 

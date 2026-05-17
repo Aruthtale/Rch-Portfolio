@@ -95,12 +95,12 @@ export default function Navigation() {
         {/* Logo */}
           <motion.a
             href="#"
-            className="relative font-jakarta font-black text-xl text-ink tracking-tighter select-none flex-shrink-0"
+            className="relative select-none flex-shrink-0 flex items-center justify-center"
             style={{ cursor: "none" }}
             whileHover={{ scale: 1.06 }}
             data-cursor="HOME"
           >
-            IHR<span className="text-violet">.</span>
+            <img src="/images/logo.png" alt="IHR Logo" className="h-8 w-auto object-contain" />
             <Doodle type="underline" className="absolute -bottom-1 left-0 w-full h-1 opacity-40" color="#6B5B95" delay={0.8} />
           </motion.a>
 

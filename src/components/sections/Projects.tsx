@@ -186,6 +186,9 @@ export default function Projects() {
         .select('*')
         .order('created_at', { ascending: true });
         
+      if (error) {
+        console.error("Error fetching projects:", error);
+      }
       if (data) {
         setProjects(data as ProjectType[]);
       }

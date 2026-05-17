@@ -1,4 +1,4 @@
-import { motion } from "framer-motion";
+import { motion, Variants } from "framer-motion";
 
 interface DoodleProps {
   type: "arrow-down" | "arrow-right" | "circle" | "scribble" | "underline";
@@ -8,7 +8,7 @@ interface DoodleProps {
 }
 
 export default function Doodle({ type, className = "", color = "currentColor", delay = 0 }: DoodleProps) {
-  const draw = {
+  const draw: Variants = {
     hidden: { pathLength: 0, opacity: 0 },
     visible: {
       pathLength: 1,

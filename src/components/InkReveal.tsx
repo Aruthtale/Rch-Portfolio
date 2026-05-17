@@ -32,9 +32,9 @@ export default function InkReveal() {
               initial={{ scale: 0.5, opacity: 0 }}
               animate={{ scale: 1, opacity: 1 }}
               transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
-              className="font-jakarta font-black text-6xl md:text-8xl text-parchment tracking-tighter select-none"
+              className="select-none flex items-center justify-center"
             >
-              IHR<span className="text-gold">.</span>
+              <img src="/images/logo.png" alt="IHR Logo" className="h-24 md:h-32 w-auto object-contain" />
             </motion.div>
 
             <motion.p

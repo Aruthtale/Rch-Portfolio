@@ -258,8 +258,8 @@ export default function Footer() {
       <div className="bg-ink px-6 md:px-12 lg:px-20 py-8">
         <div className="max-w-[1200px] mx-auto flex flex-col md:flex-row justify-between items-center gap-6">
           <div className="flex flex-col md:flex-row items-center gap-4 md:gap-8 text-center md:text-left">
-             <div className="font-jakarta font-black text-[11px] uppercase tracking-[0.25em] text-parchment">
-               IHR<span className="text-gold">.</span> — Ibnu Hambal Rch
+             <div className="font-jakarta font-black text-[11px] uppercase tracking-[0.25em] text-parchment flex items-center justify-center md:justify-start">
+               <img src="/images/logo.png" alt="IHR Logo" className="h-4 w-auto object-contain mr-2" /> — Ibnu Hambal Rch
              </div>
              <div className="font-jakarta text-[10px] uppercase tracking-[0.2em] text-parchment/40">
                © 2025 All Rights Reserved

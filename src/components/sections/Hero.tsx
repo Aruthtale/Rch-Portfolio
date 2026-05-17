@@ -106,7 +106,7 @@ export default function Hero() {
             className="hidden lg:block relative"
           >
             <div className="w-64 h-64 border-[3px] border-ink bg-violet shadow-neubrutal flex items-center justify-center relative group">
-               <span className="font-jakarta font-black text-6xl text-parchment group-hover:scale-110 transition-transform duration-500">IHR.</span>
+               <img src="/images/logo.png" alt="IHR Logo" className="w-32 h-32 object-contain group-hover:scale-110 transition-transform duration-500" />
                
                {/* Animated Doodles */}
                <Doodle type="arrow-right" className="absolute -top-16 -left-16 w-24 h-24 rotate-[-30deg]" color="#C5A059" delay={1.5} />

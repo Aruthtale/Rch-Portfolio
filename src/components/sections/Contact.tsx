@@ -1,50 +1,7 @@
 import { useRef, useState } from "react";
-import { motion, useInView, useDragControls } from "framer-motion";
+import { motion, useInView } from "framer-motion";
 import MagneticButton from "../MagneticButton";
 
-interface StickerProps {
-  emoji: string;
-  label: string;
-  href: string;
-  color: string;
-  rotation: number;
-  initialPos: { x: number; y: number };
-  cursorLabel?: string;
-}
-
-function Sticker({ emoji, label, href, color, rotation, initialPos, cursorLabel = "OPEN" }: StickerProps) {
-  const dragControls = useDragControls();
-
-  return (
-    <motion.a
-      href={href}
-      target="_blank"
-      rel="noopener noreferrer"
-      drag
-      dragControls={dragControls}
-      dragMomentum={false}
-      dragElastic={0.05}
-      initial={{ x: initialPos.x, y: initialPos.y, rotate: rotation, scale: 0, opacity: 0 }}
-      animate={{ x: initialPos.x, y: initialPos.y, rotate: rotation, scale: 1, opacity: 1 }}
-      transition={{ type: "spring", stiffness: 200, damping: 18, delay: 0.2 }}
-      whileHover={{ scale: 1.12, rotate: rotation + 4, zIndex: 10 }}
-      whileDrag={{ scale: 1.15, rotate: 0, zIndex: 20 }}
-      whileTap={{ scale: 0.95 }}
-      data-cursor={cursorLabel}
-      style={{ cursor: "none", position: "absolute" }}
-      className={`
-        sticker inline-flex flex-col items-center justify-center gap-2
-        w-24 h-24 border-[3px] border-ink shadow-neubrutal-sm
-        font-jakarta font-black text-xs uppercase tracking-wider
-        text-ink ${color} select-none
-      `}
-      aria-label={`Open ${label}`}
-    >
-      <span className="text-3xl" aria-hidden="true">{emoji}</span>
-      <span className="text-[9px] text-center leading-tight">{label}</span>
-    </motion.a>
-  );
-}
 
 export default function Contact() {
   const sectionRef = useRef<HTMLElement>(null);
@@ -117,7 +74,7 @@ export default function Contact() {
                 { icon: "✉️", label: "Email", value: "aruthtale@gmail.com", href: "mailto:aruthtale@gmail.com", tapeColor: "bg-gold/40" },
                 { icon: "🐙", label: "GitHub", value: "github.com/Zenixu", href: "https://github.com/Zenixu", tapeColor: "bg-violet/30" },
                 { icon: "📍", label: "Location", value: "Cianjur, West Java, Indonesia", href: "#", tapeColor: "bg-parchment/60" },
-              ].map((item, i) => (
+              ].map((item) => (
                 <motion.a
                   key={item.label}
                   href={item.href}
